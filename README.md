@@ -1,10 +1,12 @@
 # Awesome AI & SaaS directories
 
-A curated list of **106** AI, SaaS, startup-launch and software-review directories with a working public listing route.
+A curated list of **107** AI, SaaS, startup-launch and software-review directories with a working public listing route.
 
 The names, URLs, categories, priority tiers, costs and notes come from [GearPicked's checked directory list](https://gearpicked.com/directories/), which was source-checked on each directory's own public pages on 9–10 November 2026 (IST). Homepage URLs were rechecked on 15 November 2026 (IST); all 106 hosts responded as live (five returned HTTP 403, which is treated as a live host with bot protection, not a dead link). Two URLs had moved and are listed at their current destinations. Access labels for the five rows that disagreed with the live GearPicked table were re-checked against each directory's own submit or pricing page on 15 November 2026 (IST); SoftwareSuggest's cost text was updated from those official pages. Unverifiable costs are labelled Not stated.
 
 **This is a list of directories, not a ranking.** Priority tiers are GearPicked's editorial starting order (1 = submit first if relevant), not a traffic, Domain Rating or quality score. Domain Rating is omitted because it was not independently verified for this list.
+
+Botstest was checked separately on 2 December 2026 (Asia/Shanghai) using its own public submission page; it is an addition to the original 106-row snapshot, not a claim about the external shortlist builder.
 
 ## Disclosure
 
@@ -28,7 +30,7 @@ Access, at a glance: 15 free only; 49 free with optional paid upgrades (64 with 
 
 Directories and catalogs that mainly list AI tools, agents or GPTs.
 
-| Directory | Access | Priority tier | Checked cost (Nov 2026) | Notes |
+| Directory | Access | Priority tier | Checked cost (see check dates) | Notes |
 | --- | --- | --- | --- | --- |
 | [FutureTools](https://www.futuretools.io) | Not stated | 1 | Not stated in the checked form | AI catalog with editorial and newly added sections. Form asks for tool details and pricing model; the tool’s own “Free” pricing option is not proof that submission is free. |
 | [There's An AI For That](https://theresanaiforthat.com) | Paid / fee applies | 1 | $49 one-time review; $437 exposure package | URL check on 15 Nov 2026 returned HTTP 403 (host live; common bot protection). AI-specific launch offer with permanent listing.… |
@@ -84,6 +86,7 @@ Directories and catalogs that mainly list AI tools, agents or GPTs.
 | [UseMyAI](https://usemyai.pro) | Free + paid options | 3 | Free submission for a public listing; paid placements and launch kits optional | Its advertise page says a public listing is available through free submission; paid fees buy promoted visibility. |
 | [Vibe Coding List](https://vibecodinglist.com) | Free + paid options | 3 | Free listing if approved; optional Launch Pack | For AI-built apps and vibe-coding projects; needs a live product. |
 | [YAATD (Yet Another AI Tool Directory)](https://yaatd.com) | Free + paid options | 3 | Free after a 90-day editorial queue; paid Featured from $49 | AI editorial pre-check, then free queue or paid placement. Free listing is English-only. |
+| [Botstest](https://botstest.com/) | Free + paid options | 3 | Community listing: Free; paid directory listing: $49.00 once; sponsored placement: $199.00 | Robotics and embodied AI catalog; public submission form with editorial review. Checked 2026-12-02 (Asia/Shanghai). |
 
 ## SaaS directories
 
