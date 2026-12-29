@@ -1,8 +1,8 @@
 # Awesome AI & SaaS directories
 
-A curated list of **106** AI, SaaS, startup-launch and software-review directories with a working public listing route.
+A curated list of **107** AI, SaaS, startup-launch and software-review directories with a working public listing route.
 
-The names, URLs, categories, priority tiers, costs and notes come from [GearPicked's checked directory list](https://gearpicked.com/directories/), which was source-checked on each directory's own public pages on 9–10 November 2026 (IST). Homepage URLs were rechecked on 15 November 2026 (IST); all 106 hosts responded as live (five returned HTTP 403, which is treated as a live host with bot protection, not a dead link). Two URLs had moved and are listed at their current destinations. Access labels for the five rows that disagreed with the live GearPicked table were re-checked against each directory's own submit or pricing page on 15 November 2026 (IST); SoftwareSuggest's cost text was updated from those official pages. Unverifiable costs are labelled Not stated.
+The original 106 entries come from [GearPicked's checked directory list](https://gearpicked.com/directories/), which was source-checked on each directory's own public pages on 9–10 November 2026 (IST). Homepage URLs were rechecked on 15 November 2026 (IST); all 106 hosts responded as live (five returned HTTP 403, which is treated as a live host with bot protection, not a dead link). Two URLs had moved and are listed at their current destinations. Access labels for the five rows that disagreed with the live GearPicked table were re-checked against each directory's own submit or pricing page on 15 November 2026 (IST); SoftwareSuggest's cost text was updated from those official pages. Unverifiable costs are labelled Not stated.
 
 **This is a list of directories, not a ranking.** Priority tiers are GearPicked's editorial starting order (1 = submit first if relevant), not a traffic, Domain Rating or quality score. Domain Rating is omitted because it was not independently verified for this list.
 
@@ -10,19 +10,19 @@ The names, URLs, categories, priority tiers, costs and notes come from [GearPick
 
 This list is maintained in connection with [GearPicked](https://gearpicked.com/submit/), a manual directory submission service run by BS Rawat. GearPicked offers to submit an AI or SaaS product to these directories by hand ($99 for 100 submissions, or $149 for 200, with screenshot proof). Paid listing fees charged by the directories themselves are not included, approvals and rankings are never guaranteed, and free routes that require a badge or backlink on your site are out of GearPicked's fulfilment scope.
 
-You do not need the service to use this list. A free, no-sign-up [shortlist builder](https://gearpicked.com/directory-shortlist/) will filter and order the same 106 rows in your browser and let you download a tracker CSV. Contributions that meet the [inclusion criteria](CONTRIBUTING.md) are welcome, including corrections from people with no link to GearPicked.
+You do not need the service to use this list. A free, no-sign-up [shortlist builder](https://gearpicked.com/directory-shortlist/) will filter and order the original 106 rows in your browser and let you download a tracker CSV. Contributions that meet the [inclusion criteria](CONTRIBUTING.md) are welcome, including corrections from people with no link to GearPicked.
 
 ## Contents
 
 - [AI catalogs](#ai-catalogs) (54)
-- [SaaS directories](#saas-directories) (12)
+- [SaaS directories](#saas-directories) (13)
 - [Startup launch boards](#startup-launch-boards) (30)
 - [Review sites](#review-sites) (10)
 - [How the list was built](#how-the-list-was-built)
 - [Contributing](#contributing)
 - [Licence](#licence)
 
-Access, at a glance: 15 free only; 49 free with optional paid upgrades (64 with a free route); 21 paid or fee-based; 21 cost not stated on the public page checked.
+Access, at a glance: 15 free only; 50 free with optional paid upgrades (65 with a free route); 21 paid or fee-based; 21 cost not stated on the public page checked.
 
 ## AI catalogs
 
@@ -89,11 +89,12 @@ Directories and catalogs that mainly list AI tools, agents or GPTs.
 
 Software and SaaS catalogs, including alternative-finder sites.
 
-| Directory | Access | Priority tier | Checked cost (Nov 2026) | Notes |
+| Directory | Access | Priority tier | Checked cost (Nov–Dec 2026) | Notes |
 | --- | --- | --- | --- | --- |
 | [AlternativeTo](https://alternativeto.net) | Free + paid options | 1 | Free; optional priority review fee shown at checkout | URL check on 15 Nov 2026 returned HTTP 403 (host live; common bot protection). Best matched to software that replaces a real existing app.… |
 | [SaaSHub](https://www.saashub.com) | Not stated | 1 | Not stated in checked submission guidelines | Software alternatives directory. Supply competitors, a released product and a custom domain.… |
 | [SaaS Browser](https://saasbrowser.com) | Free | 2 | Free ("Add Your SaaS (Free)") | Large SaaS database used for B2B prospecting; add via the header link after signing up. |
+| [Altworthy](https://altworthy.com) | Free + paid options | 2 | [A listing is free.](https://altworthy.com/submit) | Software outside Big Tech ownership. Email sign-in and domain verification required. Optional [paid placements](https://altworthy.com/pricing). Checked 29 Dec 2026. |
 | [SaaSCity](https://saascity.io) | Paid / fee applies | 2 | Basic $19.99 one time; Premium $39.99 one time | Interactive directory and weekly launch rounds. The homepage now states paid listing prices, so older free-listing claims should not be reused.… |
 | [Alternative.me](https://alternative.me) | Not stated | 3 | Not stated in submission guide | Software alternatives directory; an account is required and submissions are managed from its dashboard. |
 | [Dessign](https://dessign.net) | Paid / fee applies | 3 | Single featured product $69 promotional (regular $129) | Curated design/tool directory with paid listing offers. Do not treat its self-reported DR or audience as independently verified. |
