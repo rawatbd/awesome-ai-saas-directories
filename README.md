@@ -1,6 +1,6 @@
 # Awesome AI & SaaS directories
 
-A curated list of **106** AI, SaaS, startup-launch and software-review directories with a working public listing route.
+A curated list of **107** AI, SaaS, startup-launch and software-review directories with a working public listing route.
 
 The names, URLs, categories, priority tiers, costs and notes come from [GearPicked's checked directory list](https://gearpicked.com/directories/), which was source-checked on each directory's own public pages on 9–10 November 2026 (IST). Homepage URLs were rechecked on 15 November 2026 (IST); all 106 hosts responded as live (five returned HTTP 403, which is treated as a live host with bot protection, not a dead link). Two URLs had moved and are listed at their current destinations. Access labels for the five rows that disagreed with the live GearPicked table were re-checked against each directory's own submit or pricing page on 15 November 2026 (IST); SoftwareSuggest's cost text was updated from those official pages. Unverifiable costs are labelled Not stated.
 
@@ -16,7 +16,7 @@ You do not need the service to use this list. A free, no-sign-up [shortlist buil
 
 - [AI catalogs](#ai-catalogs) (54)
 - [SaaS directories](#saas-directories) (12)
-- [Startup launch boards](#startup-launch-boards) (30)
+- [Startup launch boards](#startup-launch-boards) (31)
 - [Review sites](#review-sites) (10)
 - [How the list was built](#how-the-list-was-built)
 - [Contributing](#contributing)
@@ -130,6 +130,7 @@ Launch platforms and maker boards where new products are announced.
 | [BuildVoyage](https://buildvoyage.com) | Free | 3 | Free | Maker-led product directory. Asks for the product, technology stack and maker story; owner confirms by email link. |
 | [Firsto](https://firsto.co) | Free + paid options | 3 | Free Launch $0; paid from $19.9 | Long free queue; use only if timing does not matter. |
 | [Ftify](https://ftify.com) | Free + paid options | 3 | Free (one free listing per account); $5 Fast-track optional | Weekly vote board; top 3 free launches keep a dofollow link. |
+| [LaunchPine](https://launchpine.app/#start) | Free | 3 | Free to submit (1 Jan 2027) | Small indie app and SaaS directory. Preview a URL or enter details manually. Listings are checked before publication. |
 | [Launchator](https://launchator.com) | Free | 3 | Free ("Listing on Launchator is free") | SaaS and AI tools directory with weekly leaderboard; AI drafts the listing from your URL. |
 | [ListBulb](https://listbulb.com) | Free + paid options | 3 | Free listing; you must upvote 3 products that week to unlock it; $10.50 QuickPass optional | The upvote condition is unusual; we treat it as a free route because no payment or link back is required to be listed. |
 | [PeerPush](https://peerpush.com/) | Free + paid options | 3 | Free or paid; see homepage for current plans | Primary URL https://peerpush.net redirected to https://peerpush.com/ on 15 Nov 2026. Product URL flow includes checking for existing listings and choosing a plan.… |
