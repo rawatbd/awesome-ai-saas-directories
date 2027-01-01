@@ -93,6 +93,7 @@ Software and SaaS catalogs, including alternative-finder sites.
 | --- | --- | --- | --- | --- |
 | [AlternativeTo](https://alternativeto.net) | Free + paid options | 1 | Free; optional priority review fee shown at checkout | URL check on 15 Nov 2026 returned HTTP 403 (host live; common bot protection). Best matched to software that replaces a real existing app.… |
 | [SaaSHub](https://www.saashub.com) | Not stated | 1 | Not stated in checked submission guidelines | Software alternatives directory. Supply competitors, a released product and a custom domain.… |
+| [AffiliList](https://www.affililist.com/submit) | SaaS Affiliate Directory | SaaS Affiliate Directory | Paid ($39 one-time) | Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs |
 | [SaaS Browser](https://saasbrowser.com) | Free | 2 | Free ("Add Your SaaS (Free)") | Large SaaS database used for B2B prospecting; add via the header link after signing up. |
 | [SaaSCity](https://saascity.io) | Paid / fee applies | 2 | Basic $19.99 one time; Premium $39.99 one time | Interactive directory and weekly launch rounds. The homepage now states paid listing prices, so older free-listing claims should not be reused.… |
 | [Alternative.me](https://alternative.me) | Not stated | 3 | Not stated in submission guide | Software alternatives directory; an account is required and submissions are managed from its dashboard. |
